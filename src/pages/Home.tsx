@@ -41,7 +41,7 @@ const Home = () => {
   Hard Money Lending Across Michigan
             </h1>
             <p className="text-body-lg max-w-2xl mx-auto mb-10">
-Y2K Lending works with real estate investors across Michigan, including Metro Detroit. Contact our team to discuss private lending for investment property acquisitions, fix-and-flip projects, and bridge financing.
+Y2K Lending works with real estate investors across Michigan, including Metro Detroit. Contact our team to discuss private lending for investment property acquisitions, fix-and-flip projects, bridge financing, and transactional funding.
 </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
               <Link
@@ -110,12 +110,12 @@ Y2K Lending works with real estate investors across Michigan, including Metro De
       <section className="section-padding bg-background">
         <div className="section-container max-w-4xl">
           <h2 className="heading-section mb-6">Private Real Estate Lending Across Michigan</h2>
-          <p className="text-body mb-6">Buying an investment property, planning a renovation, or arranging your next acquisition? Y2K Lending works with real estate investors throughout Michigan, including Metro Detroit. Our financing options include fix-and-flip loans and bridge financing for investment properties.</p>
+          <p className="text-body mb-6">Buying an investment property, planning a renovation, or arranging your next acquisition? Y2K Lending works with real estate investors throughout Michigan, including Metro Detroit. Our financing options include fix-and-flip loans, bridge financing, and transactional funding for real estate wholesalers and investors completing double-close transactions.</p>
           <p className="text-body mb-6">Start with the property address, the amount you need, your project plan, and how you expect to repay the loan. These details help our team understand the transaction and discuss financing options for your deal.</p>
           <div className="flex flex-wrap gap-6 text-primary font-semibold">
             <Link to="/hard-money-lending-michigan" className="underline">Michigan hard money lending</Link>
             <Link to="/hard-money-lenders-detroit" className="underline">Metro Detroit lending</Link>
-            <Link to="/what-we-offer" className="underline">Fix-and-flip and bridge loan options</Link>
+            <Link to="/what-we-offer" className="underline">Fix-and-flip, bridge loans, and transactional funding</Link>
             <Link to="/lending-process" className="underline">How the lending process works</Link>
             <Link to="/loan-request" className="underline">Request financing for your property</Link>
           </div>

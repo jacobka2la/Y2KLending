@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Building, ArrowRightLeft, Clock, Banknote, Layers } from "lucide-react";
+import { Building, ArrowRightLeft, Clock, Banknote, Layers, Handshake } from "lucide-react";
 import PageLayout from "@/components/PageLayout";
 import AnimatedSection from "@/components/AnimatedSection";
 import bgOffer from "@/assets/bg-offer.jpg";
@@ -14,6 +14,12 @@ const offerings = [
     icon: ArrowRightLeft,
     title: "Bridge Loans",
     description: "Interim financing designed to bridge the gap between acquisition and long-term funding. Ideal for investors who need immediate capital while arranging permanent financing or awaiting a sale.",
+  },
+  {
+    icon: Handshake,
+    title: "Transactional Funding",
+    description: "Fast, short-term financing designed for real estate wholesalers and investors completing double-close transactions. Access the capital you need to close deals efficiently without tying up your own funds.",
+    cta: "Get Funded",
   },
   {
     icon: Clock,
@@ -64,6 +70,11 @@ const WhatWeOffer = () => {
                   </div>
                   <h3 className="heading-card mb-4">{item.title}</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed flex-1">{item.description}</p>
+                  {item.cta && (
+                    <Link to="/loan-request" className="mt-6 inline-flex items-center justify-center px-6 py-3 text-sm font-semibold rounded-lg bg-primary text-primary-foreground hover:bg-primary-dark transition-colors duration-200">
+                      {item.cta}
+                    </Link>
+                  )}
                 </div>
               </AnimatedSection>
             ))}
