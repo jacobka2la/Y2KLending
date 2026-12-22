@@ -9,7 +9,17 @@ const root = "dist";
 // Stable, publicly accessible landscape image for link previews.
 copyFileSync("src/assets/city-bg.jpg", join(root, "social-preview.jpg"));
 const template = readFileSync(join(root, "index.html"), "utf8");
+const posts = JSON.parse(readFileSync("src/data/blog-posts.json", "utf8"));
+const slugs = new Set();
+for (const post of posts) {
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(post.slug) || slugs.has(post.slug) || !/^\d{4}-\d{2}-\d{2}$/.test(post.date) || !post.title || !post.description || !post.intro || !post.sections?.length || !post.sources?.length) {
+    throw new Error("Invalid or duplicate blog post: " + post.slug);
+  }
+  slugs.add(post.slug);
+}
 const pages = [
+  ["/blog", "Michigan Real Estate & Lending Blog | Y2K Lending", "Michigan real estate market updates, mortgage rate trends, and private lending insights for Metro Detroit and surrounding counties."],
+  ...posts.map(post => ["/blog/" + post.slug, post.title + " | Y2K Lending", post.description]),
   ["/", "Hard Money Lenders Michigan | Y2K Lending", "Explore hard money and private real estate lending across Michigan with Y2K Lending. Serving investors statewide, including Metro Detroit. Contact us about your project."],
   ["/what-we-offer", "Fix-and-Flip & Bridge Loans in Michigan | Y2K Lending", "Explore Michigan real estate financing, including fix-and-flip loans, bridge loans, transactional funding for double closings, and asset-based lending."],
   ["/lending-process", "Real Estate Investment Loan Process | Y2K Lending", "Learn how to request investment property financing with Y2K Lending, from your initial inquiry and property review to loan terms and closing."],
@@ -20,6 +30,8 @@ const pages = [
 ];
 const escapeHtml = s => s.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 const renderablePages = {
+  "/blog": "/src/pages/Blog.tsx",
+  ...Object.fromEntries(posts.map(post => ["/blog/" + post.slug, "/src/pages/Blog.tsx"])),
   "/": "/src/pages/Home.tsx",
   "/what-we-offer": "/src/pages/WhatWeOffer.tsx",
   "/lending-process": "/src/pages/LendingProcess.tsx",
@@ -41,11 +53,16 @@ for (const [route, title, description] of pages) {
     .replace(/(<meta name="twitter:title" content=")[^"]*(")/, (_, a, b) => a + escapeHtml(title) + b)
     .replace(/(<meta property="og:description" content=")[^"]*(")/, (_, a, b) => a + escapeHtml(description) + b)
     .replace(/(<meta name="twitter:description" content=")[^"]*(")/, (_, a, b) => a + escapeHtml(description) + b);
+  const post = posts.find(post => route === "/blog/" + post.slug);
+  if (post) {
+    const schema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: post.title, description: post.description, datePublished: post.date, author: { "@type": "Organization", name: "Y2K Lending", url: "https://www.y2klending.com/" }, publisher: { "@type": "Organization", name: "Y2K Lending", url: "https://www.y2klending.com/" }, mainEntityOfPage: url };
+    html = html.replace("</head>", '<script type="application/ld+json">' + JSON.stringify(schema).replaceAll("<", "\\u003c") + '</script></head>');
+  }
   if (renderablePages[route]) {
     const { default: Page } = await vite.ssrLoadModule(renderablePages[route]);
     const content = renderToString(React.createElement(MemoryRouter, { initialEntries: [route] }, React.createElement(Page)));
     if (!content.includes("<main")) throw new Error("SSR content missing main element for " + route);
-    html = html.replace('<div id="root"></div>', '<div id="root">' + content + '</div>');
+    html = html.replace('<div id="root"></div>', () => '<div id="root">' + content + '</div>');
   }
   if (route === "/") {
     // The homepage is the root index file, not a nested route.
@@ -57,4 +74,10 @@ for (const [route, title, description] of pages) {
   }
 }
 } finally { await vite.close(); }
+const sitemap = readFileSync("public/sitemap.xml", "utf8").replace("</urlset>", [
+  '  <url><loc>https://www.y2klending.com/blog</loc></url>',
+  ...posts.map(post => '  <url><loc>https://www.y2klending.com/blog/' + escapeHtml(post.slug) + '</loc><lastmod>' + escapeHtml(post.date) + '</lastmod></url>'),
+  "</urlset>"
+].join("\n"));
+writeFileSync(join(root, "sitemap.xml"), sitemap);
 console.log("Generated crawlable HTML for " + pages.length + " pages, including public informational page SSR.");

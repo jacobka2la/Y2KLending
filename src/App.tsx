@@ -13,6 +13,7 @@ import LendingProcess from "./pages/LendingProcess";
 import WhyChooseUs from "./pages/WhyChooseUs";
 import LoanRequest from "./pages/LoanRequest";
 import NotFound from "./pages/NotFound";
+import Blog from "./pages/Blog";
 
 const queryClient = new QueryClient();
 
@@ -30,6 +31,8 @@ const App = () => (
           <Route path="/lending-process" element={<LendingProcess />} />
           <Route path="/why-choose-us" element={<WhyChooseUs />} />
           <Route path="/loan-request" element={<LoanRequest />} />
+          <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/:slug" element={<Blog />} />
           <Route path="*" element={<NotFound />} />
           <Route path="/hard-money-lenders-detroit" element={<HardMoneyDetroit />} />
           <Route path="/hard-money-lending-michigan" element={<HardMoneyMichigan />} />

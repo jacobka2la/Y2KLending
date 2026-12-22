@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "metro-detroit-real-estate-market-mortgage-rates-december-2026",
+    "title": "Metro Detroit Real Estate Market & Mortgage Rates: December 2026",
+    "description": "A December financing and housing market update for investors in Oakland, Macomb, Wayne and Washtenaw counties, with current national mortgage rate benchmarks.",
+    "date": "2026-12-22",
+    "category": "Market Update",
+    "region": "Metro Detroit",
+    "intro": "As the year winds down, investors evaluating Michigan real estate face a combination of elevated mortgage costs and a slower regional sales pace. The latest national mortgage-rate release and regional October housing report offer two distinct perspectives on the market.",
+    "sections": [
+      {
+        "heading": "Where mortgage rates stand",
+        "paragraphs": [
+          "Freddie Mac's December 17, 2026 survey reported a national average rate of 7.15% for a 30-year fixed-rate mortgage, compared with 7.23% on December 10. Its 15-year fixed-rate average was 6.55%. The surveys describe conventional residential mortgage applications nationwide; they do not represent the cost of private investment-property financing or a rate offered by Y2K Lending.",
+          "For investors planning a resale or refinance, conventional borrowing costs can affect the eventual buyer pool and the assumptions behind a potential exit. Private lending terms are evaluated separately, based on the particular property and transaction."
+        ]
+      },
+      {
+        "heading": "What the Metro Detroit housing data shows",
+        "paragraphs": [
+          "The Greater Metropolitan Association of REALTORS reported that 3,688 homes sold across Oakland, Wayne, Macomb and Washtenaw counties in October 2026, compared with 4,043 in September. The October total was 16.3% lower than a year earlier. The report was published November 18 and uses data current as of November 9; it describes October, not December sales.",
+          "The same report identified a combined inventory of 13,521 homes at the end of October and an average of about 37 days to go under contract. These regional figures can help contextualize demand, but they do not predict the sale date or value of an individual property."
+        ]
+      },
+      {
+        "heading": "Oakland, Macomb, Wayne and Washtenaw counties",
+        "paragraphs": [
+          "In Oakland County communities such as West Bloomfield, Farmington Hills, Troy and Southfield, comparable sales should reflect the specific neighborhood, property type and condition rather than a broad county average.",
+          "In Macomb County, including Sterling Heights, Warren and Clinton Township, investors evaluating a renovation can compare local recently sold properties and account for the scope of work. In Wayne County, Detroit, Dearborn and Livonia represent distinct local markets: the same regional sales figures do not apply equally to every community.",
+          "Washtenaw County, including Ann Arbor and Ypsilanti, is another distinct market. The regional report showed a year-over-year increase in listed inventory there. Local comparable sales remain important when evaluating a specific acquisition."
+        ]
+      },
+      {
+        "heading": "What different financing options are designed to do",
+        "paragraphs": [
+          "Fix-and-flip financing supports acquisition and renovation strategies. Bridge financing addresses a gap before a longer-term financing arrangement or sale. Transactional funding is intended for wholesalers and investors completing double-close transactions. These serve different purposes and have different transaction requirements.",
+          "Y2K Lending works with real estate investors across Michigan. When discussing an inquiry, property location, contract details, renovation plans when applicable, and the intended exit help establish which financing structure may be appropriate."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Freddie Mac — December 17, 2026 Primary Mortgage Market Survey archive",
+        "url": "https://www.freddiemac.com/pmms/pmms_archives"
+      },
+      {
+        "name": "Greater Metropolitan Association of REALTORS — October 2026 Metro Detroit housing market report",
+        "url": "https://gmaronline.com/node/59520"
+      }
+    ]
+  }
+]

@@ -23,6 +23,14 @@
     {
       "source": "/hard-money-lending-michigan",
       "destination": "/hard-money-lending-michigan/index.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog/index.html"
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/blog/:slug/index.html"
     }
   ]
 }

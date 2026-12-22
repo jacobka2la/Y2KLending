@@ -6,6 +6,7 @@ const navItems = [
   { label: "What We Offer", path: "/what-we-offer" },
   { label: "Lending Process", path: "/lending-process" },
   { label: "Why Choose Us", path: "/why-choose-us" },
+  { label: "Blog", path: "/blog" },
   { label: "Submit a Loan Request", path: "/loan-request" },
 ];
 
@@ -16,9 +17,9 @@ const Navbar = () => {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-card/90 backdrop-blur-md border-b border-border">
       {/* Desktop Layout */}
-      <div className="hidden md:flex section-container items-center h-20">
+      <div className="hidden lg:flex section-container items-center h-20">
         {/* Logo */}
-        <Link to="/" className="flex items-center gap-2 mr-8">
+        <Link to="/" className="flex items-center gap-2 mr-3 xl:mr-8">
           <span className="inline-flex items-center justify-center w-[60px] h-[34px] rounded-md bg-foreground text-background text-xl font-bold font-body tracking-tight leading-none uppercase">Y2K</span>
           <span className="text-lg font-semibold font-body text-foreground tracking-wide uppercase">Lending</span>
         </Link>
@@ -26,12 +27,12 @@ const Navbar = () => {
         {/* Navigation Links */}
         <div className="flex items-center justify-center flex-1 gap-1">
           {navItems.map((item) => {
-            const isActive = location.pathname === item.path;
+            const isActive = location.pathname === item.path || (item.path === '/blog' && location.pathname.startsWith('/blog/'));
             return (
               <Link
                 key={item.path}
                 to={item.path}
-                className={`relative px-4 py-2 text-sm font-medium rounded-lg transition-colors duration-200 text-center ${
+                className={`relative px-2 xl:px-4 py-2 text-sm font-medium rounded-lg transition-colors duration-200 text-center ${
                   isActive
                     ? "text-primary bg-primary-light"
                     : "text-muted-foreground hover:text-foreground hover:bg-muted"
@@ -57,7 +58,7 @@ const Navbar = () => {
       </div>
 
       {/* Mobile Layout */}
-      <div className="md:hidden">
+      <div className="lg:hidden">
         {/* Logo Row */}
         <div className="flex items-center justify-center h-16 px-4">
           <Link to="/" className="flex items-center gap-2">
@@ -74,7 +75,7 @@ const Navbar = () => {
         <div className="overflow-x-auto border-t border-border scrollbar-hide">
           <div className="flex items-center gap-1 px-4 py-2 w-max">
             {navItems.map((item) => {
-              const isActive = location.pathname === item.path;
+              const isActive = location.pathname === item.path || (item.path === '/blog' && location.pathname.startsWith('/blog/'));
               return (
                 <Link
                   key={item.path}
