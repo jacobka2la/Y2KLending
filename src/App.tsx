@@ -14,6 +14,8 @@ import WhyChooseUs from "./pages/WhyChooseUs";
 import LoanRequest from "./pages/LoanRequest";
 import NotFound from "./pages/NotFound";
 import Blog from "./pages/Blog";
+import LendingDetail from "./pages/LendingDetail";
+import lendingPages from "@/data/lending-pages.json";
 
 const queryClient = new QueryClient();
 
@@ -33,6 +35,7 @@ const App = () => (
           <Route path="/loan-request" element={<LoanRequest />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<Blog />} />
+          {lendingPages.map(page => <Route key={page.slug} path={"/" + page.slug} element={<LendingDetail />} />)}
           <Route path="*" element={<NotFound />} />
           <Route path="/hard-money-lenders-detroit" element={<HardMoneyDetroit />} />
           <Route path="/hard-money-lending-michigan" element={<HardMoneyMichigan />} />

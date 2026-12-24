@@ -31,6 +31,46 @@
     {
       "source": "/blog/:slug",
       "destination": "/blog/:slug/index.html"
+    },
+    {
+      "source": "/hard-money-lenders-oakland-county",
+      "destination": "/hard-money-lenders-oakland-county/index.html"
+    },
+    {
+      "source": "/hard-money-lenders-macomb-county",
+      "destination": "/hard-money-lenders-macomb-county/index.html"
+    },
+    {
+      "source": "/hard-money-lenders-wayne-county",
+      "destination": "/hard-money-lenders-wayne-county/index.html"
+    },
+    {
+      "source": "/hard-money-lenders-washtenaw-county",
+      "destination": "/hard-money-lenders-washtenaw-county/index.html"
+    },
+    {
+      "source": "/fix-and-flip-loans-michigan",
+      "destination": "/fix-and-flip-loans-michigan/index.html"
+    },
+    {
+      "source": "/bridge-loans-michigan",
+      "destination": "/bridge-loans-michigan/index.html"
+    },
+    {
+      "source": "/transactional-funding-michigan",
+      "destination": "/transactional-funding-michigan/index.html"
+    },
+    {
+      "source": "/short-term-investment-loans-michigan",
+      "destination": "/short-term-investment-loans-michigan/index.html"
+    },
+    {
+      "source": "/fast-real-estate-funding-michigan",
+      "destination": "/fast-real-estate-funding-michigan/index.html"
+    },
+    {
+      "source": "/asset-based-lending-michigan",
+      "destination": "/asset-based-lending-michigan/index.html"
     }
   ]
 }

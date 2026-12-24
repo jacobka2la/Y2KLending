@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import lendingPages from "@/data/lending-pages.json";
 import { ArrowRight, Building2, Hammer, ArrowRightLeft, MapPin, Phone, Mail, CheckCircle2 } from "lucide-react";
 import PageLayout from "@/components/PageLayout";
 import AnimatedSection from "@/components/AnimatedSection";
@@ -68,6 +69,16 @@ export default function HardMoneyMichigan() {
                 </div>
               </AnimatedSection>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section-padding bg-background">
+        <div className="section-container">
+          <h2 className="heading-section mb-5">Local Lending in Metro Detroit and Surrounding Counties</h2>
+          <p className="text-body mb-8">Find information about local properties and preparing your real estate financing inquiry in each county.</p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {lendingPages.filter(page => page.kind === "area").map(page => <Link key={page.slug} to={"/" + page.slug} className="card-elevated border border-border hover:text-primary text-center font-semibold">{page.label}</Link>)}
           </div>
         </div>
       </section>

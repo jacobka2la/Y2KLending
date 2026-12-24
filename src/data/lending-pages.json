@@ -1,0 +1,404 @@
+[
+  {
+    "slug": "hard-money-lenders-oakland-county",
+    "kind": "area",
+    "title": "Hard Money Lenders in Oakland County, Michigan",
+    "label": "Oakland County",
+    "description": "Private real estate lending for investment properties in Oakland County, including West Bloomfield, Troy, Novi, Farmington Hills, and Pontiac.",
+    "intro": "Y2K Lending works with real estate investors evaluating acquisitions, renovations, bridge loans and double-close transactions across Oakland County. Tell our team about the property and the intended investment strategy.",
+    "sections": [
+      {
+        "heading": "Investing across Oakland County",
+        "text": "West Bloomfield Township, Bloomfield Hills, Troy, Rochester Hills, Novi, Wixom, Farmington Hills, Southfield and Pontiac are distinct local property markets. For a resale project, comparable sales in the same neighborhood and price range are more useful than a countywide average."
+      },
+      {
+        "heading": "Planning an Oakland County renovation",
+        "text": "A cosmetic renovation and a project involving structural or mechanical work have different budgets and timelines. Identify what work is needed, how the property will be accessed, and which municipality's building department is responsible for relevant approvals."
+      },
+      {
+        "heading": "Researching a property before a loan inquiry",
+        "text": "Oakland County's Property Gateway offers parcel reports and maps by address or parcel identifier; some reports carry fees. Use those records alongside current local comparable sales and information from the property's municipality. Parcel records do not replace a title review or inspection."
+      }
+    ],
+    "checklist": [
+      "Property address and parcel identifier",
+      "Recent comparable sales and property condition",
+      "Scope of work, contractor estimates and holding costs",
+      "Purchase contract or ownership details and planned exit"
+    ],
+    "faq": [
+      {
+        "question": "Can I discuss funding for a property in Novi or West Bloomfield?",
+        "answer": "Yes. Include the exact property address, project plan and desired closing date in your request."
+      },
+      {
+        "question": "Does the county determine the terms of a hard money loan?",
+        "answer": "No standard county-specific terms are published. Financing is considered individually based on the deal."
+      }
+    ],
+    "resource": {
+      "name": "Oakland County Property Gateway",
+      "url": "https://gis.oakgov.com/propertygateway/home.mvc"
+    }
+  },
+  {
+    "slug": "hard-money-lenders-macomb-county",
+    "kind": "area",
+    "title": "Hard Money Lenders in Macomb County, Michigan",
+    "label": "Macomb County",
+    "description": "Explore Macomb County real estate investment financing in Sterling Heights, Warren, Shelby Township, Clinton Township and nearby communities.",
+    "intro": "Y2K Lending welcomes private lending inquiries for Macomb County investment properties, from acquisition and renovation projects to short-term bridge and transactional funding needs.",
+    "sections": [
+      {
+        "heading": "Property types and local resale plans",
+        "text": "Sterling Heights, Warren, Clinton Township, Shelby Township, Macomb Township, Utica, Roseville and Mount Clemens each have different neighborhoods and property types. When estimating a sale price, compare similar homes in the same local market instead of relying on a broad regional figure."
+      },
+      {
+        "heading": "Budgeting for a Macomb County property",
+        "text": "For a rental-to-resale or fix-and-flip transaction, distinguish repairs required to make the property marketable from optional upgrades. A scope of work, bids, expected occupancy status and carrying costs help explain the planned transaction."
+      },
+      {
+        "heading": "Checking local property and tax information",
+        "text": "Macomb County Treasurer's tax information page directs property owners to relevant tax and GIS resources. Confirm the property identifier and outstanding taxes with appropriate county and municipal offices, and coordinate any title questions with the closing professional."
+      }
+    ],
+    "checklist": [
+      "Address, purchase status and current occupancy",
+      "Itemized renovation plan and local comparable sales",
+      "Property tax information and other carrying costs",
+      "Expected sale, refinance or other repayment plan"
+    ],
+    "faq": [
+      {
+        "question": "Can I request bridge financing for a Macomb County investment property?",
+        "answer": "Yes. Explain the temporary funding need and how you expect the financing to be repaid."
+      },
+      {
+        "question": "Can wholesalers inquire about a double closing?",
+        "answer": "Yes. Share both transactions' status and closing arrangements so the team can review the inquiry."
+      }
+    ],
+    "resource": {
+      "name": "Macomb County Treasurer — Tax Information",
+      "url": "https://www.macombgov.org/departments/treasurers-office/tax-information"
+    }
+  },
+  {
+    "slug": "hard-money-lenders-wayne-county",
+    "kind": "area",
+    "title": "Hard Money Lenders in Wayne County, Michigan",
+    "label": "Wayne County",
+    "description": "Hard money and private lending inquiries for Wayne County investors in Detroit, Dearborn, Livonia, Canton, Taylor and Downriver communities.",
+    "intro": "Y2K Lending welcomes investment-property financing inquiries throughout Wayne County, including Detroit and suburban communities. Describe the specific transaction, local property conditions and your intended exit.",
+    "sections": [
+      {
+        "heading": "Detroit and the surrounding markets",
+        "text": "Detroit, Dearborn, Livonia, Westland, Canton Township, Taylor and the Downriver communities span many different markets. A property in Detroit city limits may have a different inspection and local records process from a property in another Wayne County municipality."
+      },
+      {
+        "heading": "Acquisition and rehabilitation details",
+        "text": "When assessing an older investment property, document the current condition, utilities, roof, mechanical systems and any planned rehabilitation. If you intend to sell after renovating, compare nearby sales of similarly finished properties."
+      },
+      {
+        "heading": "Property taxes and records",
+        "text": "The Wayne County Treasurer provides a parcel or address search that distinguishes Detroit properties from other Wayne County municipalities. Verify the property identifier, check relevant tax records and work with the closing professional on title and other transaction-specific questions."
+      }
+    ],
+    "checklist": [
+      "Exact municipality and property identifier",
+      "Ownership, purchase contract and occupancy details",
+      "Condition documentation and renovation plan",
+      "Proposed closing date and repayment plan"
+    ],
+    "faq": [
+      {
+        "question": "Do you consider properties outside Detroit itself?",
+        "answer": "Yes. Y2K Lending welcomes investment inquiries from across Wayne County and Michigan."
+      },
+      {
+        "question": "Can I inquire about renovating a vacant property?",
+        "answer": "Yes. Describe the vacancy, the condition, budget, work schedule and intended disposition. Approval is not guaranteed."
+      }
+    ],
+    "resource": {
+      "name": "Wayne County Treasurer — Property Search",
+      "url": "https://pto.waynecounty.com/oc/"
+    }
+  },
+  {
+    "slug": "hard-money-lenders-washtenaw-county",
+    "kind": "area",
+    "title": "Hard Money Lenders in Washtenaw County, Michigan",
+    "label": "Washtenaw County",
+    "description": "Private real estate lending inquiries in Ann Arbor, Ypsilanti, Saline, Dexter and Washtenaw County.",
+    "intro": "For a Washtenaw County investment purchase or renovation, Y2K Lending welcomes inquiries about fix-and-flip, bridge, short-term investment and transactional financing.",
+    "sections": [
+      {
+        "heading": "Ann Arbor, Ypsilanti and nearby communities",
+        "text": "Ann Arbor, Ypsilanti, Saline, Dexter and surrounding townships have different neighborhoods, property characteristics and buyer pools. Compare recently sold properties matching the location and condition of the proposed investment."
+      },
+      {
+        "heading": "Planning the investment strategy",
+        "text": "For an acquisition intended for resale or a future rental, identify whether renovation or other work is planned and how the proposed financing will be repaid. If the property is currently leased, document existing occupancy and the implications for the proposed transaction."
+      },
+      {
+        "heading": "Local mapping resources",
+        "text": "MapWashtenaw provides access to county parcel data, aerial imagery, natural features and terrain layers. These resources can help identify the parcel and its surroundings before a more detailed review with qualified local professionals. Verify municipal records and do not rely on GIS data alone for boundaries or title."
+      }
+    ],
+    "checklist": [
+      "Address and property ownership or contract status",
+      "Relevant neighborhood comparables",
+      "Renovation, occupancy and holding-cost details",
+      "Intended repayment source and timeline"
+    ],
+    "faq": [
+      {
+        "question": "Can I discuss funding in Ann Arbor or Ypsilanti?",
+        "answer": "Yes. Include the property's exact location and investment plan."
+      },
+      {
+        "question": "Do you publish different lending rates for Washtenaw County?",
+        "answer": "No. Proposed terms and availability are discussed directly with the team for the particular transaction."
+      }
+    ],
+    "resource": {
+      "name": "Washtenaw County — MapWashtenaw",
+      "url": "https://www.washtenaw.org/mapwashtenaw?contentId=120d3fbb-287d-4b3f-b825-abf04a43adf4"
+    }
+  },
+  {
+    "slug": "fix-and-flip-loans-michigan",
+    "kind": "loan",
+    "title": "Fix-and-Flip Loans in Michigan",
+    "label": "Fix-and-Flip Financing",
+    "description": "Explore private financing for Michigan real estate investors acquiring, renovating and reselling investment properties.",
+    "intro": "Y2K Lending offers financing conversations for investors acquiring and renovating real estate in Michigan. Share the purchase, repair scope and planned resale so the team can review the proposed transaction.",
+    "sections": [
+      {
+        "heading": "What is fix-and-flip financing?",
+        "text": "It is investment-property financing designed around the acquisition, renovation and eventual resale of a property. The scope, cost, timing and resale assumptions are central to understanding the transaction."
+      },
+      {
+        "heading": "Planning the renovation and resale",
+        "text": "A project plan can distinguish necessary repairs from upgrades intended to improve marketability. Relevant recently sold comparable properties can provide context for resale assumptions; estimated resale value is not guaranteed."
+      },
+      {
+        "heading": "Discussing the project before closing",
+        "text": "Explain whether the property is already under contract or owned, which work is planned, who is expected to perform it, and how the project will be carried through completion."
+      }
+    ],
+    "checklist": [
+      "Purchase contract or existing ownership information",
+      "Property condition and itemized repair estimates",
+      "Relevant local comparable sales",
+      "Project timeline and intended sale"
+    ],
+    "faq": [
+      {
+        "question": "Can I ask about a property requiring substantial repairs?",
+        "answer": "Yes. Include the current condition, proposed work and estimated budget."
+      },
+      {
+        "question": "Are renovation costs automatically included in the loan?",
+        "answer": "Funding structure depends on the particular inquiry. Contact the team to discuss what may be available."
+      }
+    ],
+    "resource": null
+  },
+  {
+    "slug": "bridge-loans-michigan",
+    "kind": "loan",
+    "title": "Real Estate Bridge Loans in Michigan",
+    "label": "Bridge Loans",
+    "description": "Learn about bridge financing for Michigan investment properties while arranging a planned sale or longer-term financing.",
+    "intro": "Bridge financing is intended to help address a temporary financing gap in a real estate investment transaction. Y2K Lending reviews each inquiry based on the proposed property, timing and repayment plan.",
+    "sections": [
+      {
+        "heading": "When bridge financing may be relevant",
+        "text": "An investor may need interim financing while preparing an existing property for sale, completing an acquisition or arranging longer-term funding. The planned source of repayment and events that must occur before repayment are important details."
+      },
+      {
+        "heading": "Planning the exit",
+        "text": "For a sale exit, provide the intended listing and closing milestones. For a refinance exit, identify the anticipated financing and any outstanding steps. An alternative plan can clarify how delays would be handled."
+      },
+      {
+        "heading": "How a bridge loan differs from transactional funding",
+        "text": "Bridge financing generally addresses an interim funding need over a transition, while transactional funding focuses on the purchase and resale in a double closing."
+      }
+    ],
+    "checklist": [
+      "Existing property ownership or acquisition details",
+      "Current loan obligations if applicable",
+      "Reason for interim financing and target date",
+      "Sale or refinance plan"
+    ],
+    "faq": [
+      {
+        "question": "Can bridge financing be discussed before a property is listed?",
+        "answer": "Yes. Describe the expected sale plan and timing."
+      },
+      {
+        "question": "Does a bridge loan guarantee that I will qualify for a later refinance?",
+        "answer": "No. Long-term financing must be evaluated independently."
+      }
+    ],
+    "resource": null
+  },
+  {
+    "slug": "transactional-funding-michigan",
+    "kind": "loan",
+    "title": "Transactional Funding in Michigan",
+    "label": "Transactional Funding",
+    "description": "Explore transactional funding for Michigan real estate wholesalers and investors completing double-close transactions.",
+    "intro": "Y2K Lending offers transactional funding for real estate wholesalers and investors arranging a purchase followed by a resale. Share the details of both transactions to discuss the funding need.",
+    "sections": [
+      {
+        "heading": "What is transactional funding?",
+        "text": "Transactional funding is short-term financing intended for transactions in which an investor first purchases a property and then resells it to a separate buyer. It is associated with double closings, where each sale is handled as a separate transaction."
+      },
+      {
+        "heading": "Preparing a double-close transaction",
+        "text": "A discussion may include the status of both purchase agreements, the proposed buyer's funding arrangements, expected closing sequence, and the title or closing professional's coordination. Transaction structure and documentation are evaluated individually."
+      },
+      {
+        "heading": "Double closing versus assignment",
+        "text": "A double closing involves two separate property transfers, whereas an assignment typically transfers contract rights. Whether either arrangement is suitable depends on the specific contracts and applicable requirements; consult the appropriate closing or legal professional."
+      }
+    ],
+    "checklist": [
+      "Property address and both purchase agreements",
+      "Status of the end buyer and expected financing",
+      "Proposed closing dates and closing professional contact",
+      "Any contingencies or unresolved transaction details"
+    ],
+    "faq": [
+      {
+        "question": "Is this the same as a fix-and-flip loan?",
+        "answer": "No. Transactional funding is intended for the purchase and resale in a double closing rather than a renovation project."
+      },
+      {
+        "question": "What are Y2K Lending's transactional funding fees and requirements?",
+        "answer": "Contact the team to discuss the proposed terms, documentation and availability for your transaction."
+      }
+    ],
+    "resource": null
+  },
+  {
+    "slug": "short-term-investment-loans-michigan",
+    "kind": "loan",
+    "title": "Short-Term Real Estate Investment Loans in Michigan",
+    "label": "Short-Term Investment Loans",
+    "description": "Discuss short-term private lending for Michigan real estate investment transactions with defined repayment plans.",
+    "intro": "Short-term investment loans can support a time-sensitive real estate purchase or other defined investment strategy. Y2K Lending welcomes inquiries that explain the property's purpose, ownership and expected repayment.",
+    "sections": [
+      {
+        "heading": "A defined financing need",
+        "text": "Short-term investment financing can be relevant when the intended plan is tied to a specific property event, such as a sale or refinance. The business purpose and timing of that event help define the financing need."
+      },
+      {
+        "heading": "Understanding holding costs",
+        "text": "Ownership expenses, taxes, insurance, maintenance and financing costs can continue while the property is held. Discuss how these expenses fit into the proposed investment plan and how delays would affect it."
+      },
+      {
+        "heading": "Comparing financing approaches",
+        "text": "A planned renovation and resale may call for fix-and-flip financing; temporary interim financing may fit a bridge inquiry. Share the details rather than assuming a product before review."
+      }
+    ],
+    "checklist": [
+      "Property details and investment purpose",
+      "Requested financing and intended use",
+      "Holding expenses and transaction timeline",
+      "Expected repayment event and contingency plan"
+    ],
+    "faq": [
+      {
+        "question": "Can I discuss a property I already own?",
+        "answer": "Yes. Describe the ownership status, existing obligations and financing purpose."
+      },
+      {
+        "question": "How long is a short-term investment loan?",
+        "answer": "Y2K Lending does not publish a standard term. Discuss the specifics of your inquiry with the team."
+      }
+    ],
+    "resource": null
+  },
+  {
+    "slug": "fast-real-estate-funding-michigan",
+    "kind": "loan",
+    "title": "Time-Sensitive Real Estate Funding in Michigan",
+    "label": "Fast Funding Solutions",
+    "description": "Discuss time-sensitive real estate financing with Y2K Lending for Michigan investment transactions.",
+    "intro": "When an investment opportunity has an upcoming closing deadline, Y2K Lending welcomes inquiries outlining the deal's timing and information available for review.",
+    "sections": [
+      {
+        "heading": "Managing a time-sensitive acquisition",
+        "text": "Share the closing date and any contract deadlines that affect the transaction. State clearly which documents are ready and what remains outstanding so the team can understand the schedule."
+      },
+      {
+        "heading": "Avoiding last-minute information gaps",
+        "text": "A complete property address, purchase agreement or ownership information, requested amount, title or closing contact and planned repayment can clarify the financing request. Closing depends on documentation and transaction-specific review."
+      },
+      {
+        "heading": "Choosing the relevant financing structure",
+        "text": "An urgent purchase may involve a bridge, renovation, short-term investment or double-close transaction. The underlying strategy matters in addition to the funding deadline."
+      }
+    ],
+    "checklist": [
+      "Purchase or ownership details and target closing date",
+      "Relevant property information and available documents",
+      "Closing professional contact and outstanding contingencies",
+      "Investment plan and proposed repayment"
+    ],
+    "faq": [
+      {
+        "question": "How quickly can Y2K Lending fund a deal?",
+        "answer": "Timing depends on the transaction and review. Contact the team directly about your deadline; no specific funding speed is guaranteed."
+      },
+      {
+        "question": "Can I submit an inquiry while still collecting documents?",
+        "answer": "Yes. Explain what is available and any outstanding details."
+      }
+    ],
+    "resource": null
+  },
+  {
+    "slug": "asset-based-lending-michigan",
+    "kind": "loan",
+    "title": "Asset-Based Real Estate Lending in Michigan",
+    "label": "Asset-Based Lending",
+    "description": "Learn about property-focused private lending for Michigan investment real estate and prepare a financing inquiry.",
+    "intro": "Asset-based real estate lending places primary emphasis on the underlying property and transaction. Y2K Lending invites investors to share property information, financing needs and the intended repayment plan.",
+    "sections": [
+      {
+        "heading": "What property-focused lending means",
+        "text": "The property is central to evaluating asset-based real estate financing. Its condition, location, existing obligations, supporting valuation information and the proposed investment strategy provide context."
+      },
+      {
+        "heading": "Property value versus repayment",
+        "text": "The property's value and the proposed method of repayment are separate considerations. An estimated resale price or planned refinance is not a guarantee of repayment or approval."
+      },
+      {
+        "heading": "Preparing information for a property review",
+        "text": "Provide the property address, its present condition, whether you own it or have it under contract, existing obligations if applicable, and the planned investment outcome."
+      }
+    ],
+    "checklist": [
+      "Property address, description and ownership information",
+      "Available valuation information or comparable sales",
+      "Existing obligations and intended financing purpose",
+      "Exit strategy and timing"
+    ],
+    "faq": [
+      {
+        "question": "Does asset-based lending mean borrower information is irrelevant?",
+        "answer": "No. Review is transaction-specific and may involve additional borrower and property information."
+      },
+      {
+        "question": "Does an estimated property value guarantee funding?",
+        "answer": "No. Value estimates are only one part of a transaction review."
+      }
+    ],
+    "resource": null
+  }
+]

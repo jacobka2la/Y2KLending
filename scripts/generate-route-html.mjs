@@ -17,7 +17,9 @@ for (const post of posts) {
   }
   slugs.add(post.slug);
 }
+const lendingPages = JSON.parse(readFileSync("src/data/lending-pages.json", "utf8"));
 const pages = [
+  ...lendingPages.map(page => ["/" + page.slug, page.title + " | Y2K Lending", page.description]),
   ["/blog", "Michigan Real Estate & Lending Blog | Y2K Lending", "Michigan real estate market updates, mortgage rate trends, and private lending insights for Metro Detroit and surrounding counties."],
   ...posts.map(post => ["/blog/" + post.slug, post.title + " | Y2K Lending", post.description]),
   ["/", "Hard Money Lenders Michigan | Y2K Lending", "Explore hard money and private real estate lending across Michigan with Y2K Lending. Serving investors statewide, including Metro Detroit. Contact us about your project."],
@@ -30,6 +32,7 @@ const pages = [
 ];
 const escapeHtml = s => s.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 const renderablePages = {
+  ...Object.fromEntries(lendingPages.map(page => ["/" + page.slug, "/src/pages/LendingDetail.tsx"])),
   "/blog": "/src/pages/Blog.tsx",
   ...Object.fromEntries(posts.map(post => ["/blog/" + post.slug, "/src/pages/Blog.tsx"])),
   "/": "/src/pages/Home.tsx",
@@ -75,6 +78,7 @@ for (const [route, title, description] of pages) {
 }
 } finally { await vite.close(); }
 const sitemap = readFileSync("public/sitemap.xml", "utf8").replace("</urlset>", [
+  ...lendingPages.map(page => '  <url><loc>https://www.y2klending.com/' + escapeHtml(page.slug) + '</loc></url>'),
   '  <url><loc>https://www.y2klending.com/blog</loc></url>',
   ...posts.map(post => '  <url><loc>https://www.y2klending.com/blog/' + escapeHtml(post.slug) + '</loc><lastmod>' + escapeHtml(post.date) + '</lastmod></url>'),
   "</urlset>"

@@ -8,32 +8,38 @@ const offerings = [
   {
     icon: Building,
     title: "Fix and Flip Financing",
+    path: "/fix-and-flip-loans-michigan",
     description: "Short-term capital for investors acquiring, renovating, and reselling residential or commercial properties. Our financing is structured to align with your project timeline and expected return.",
   },
   {
     icon: ArrowRightLeft,
     title: "Bridge Loans",
+    path: "/bridge-loans-michigan",
     description: "Interim financing designed to bridge the gap between acquisition and long-term funding. Ideal for investors who need immediate capital while arranging permanent financing or awaiting a sale.",
   },
   {
     icon: Handshake,
     title: "Transactional Funding",
+    path: "/transactional-funding-michigan",
     description: "Fast, short-term financing designed for real estate wholesalers and investors completing double-close transactions. Access the capital you need to close deals efficiently without tying up your own funds.",
     cta: "Get Funded",
   },
   {
     icon: Clock,
     title: "Short-Term Investment Loans",
+    path: "/short-term-investment-loans-michigan",
     description: "Flexible loan structures for real estate investment strategies that require capital on a compressed timeline. We work with investors executing on time-sensitive acquisitions and dispositions.",
   },
   {
     icon: Banknote,
     title: "Fast Funding Solutions",
+    path: "/fast-real-estate-funding-michigan",
     description: "When a deal cannot wait, our accelerated review and funding process ensures that qualified borrowers receive capital with the speed their opportunities demand.",
   },
   {
     icon: Layers,
     title: "Asset-Based Lending",
+    path: "/asset-based-lending-michigan",
     description: "Our lending decisions are driven primarily by the underlying real estate asset, allowing experienced investors to secure financing based on the strength and value of the property itself.",
   },
 ];
@@ -70,6 +76,7 @@ const WhatWeOffer = () => {
                   </div>
                   <h3 className="heading-card mb-4">{item.title}</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed flex-1">{item.description}</p>
+                  <Link to={item.path} className="mt-5 text-primary font-semibold underline underline-offset-4">Learn more about {item.title}</Link>
                   {item.cta && (
                     <Link to="/loan-request" className="mt-6 inline-flex items-center justify-center px-6 py-3 text-sm font-semibold rounded-lg bg-primary text-primary-foreground hover:bg-primary-dark transition-colors duration-200">
                       {item.cta}

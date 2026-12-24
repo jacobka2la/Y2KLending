@@ -1,8 +1,10 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import posts from "@/data/blog-posts.json";
+import lendingPages from "@/data/lending-pages.json";
 
 const metadata: Record<string, [string, string]> = {
+  ...Object.fromEntries(lendingPages.map(page => ["/" + page.slug, [page.title + " | Y2K Lending", page.description] as [string, string]])),
   "/blog": ["Michigan Real Estate & Lending Blog | Y2K Lending", "Michigan real estate market updates, mortgage rate trends, and private lending insights for Metro Detroit and surrounding counties."],
   ...Object.fromEntries(posts.map(post => ["/blog/" + post.slug, [post.title + " | Y2K Lending", post.description] as [string, string]])),
   "/": ["Hard Money Lenders Michigan | Y2K Lending", "Explore hard money and private real estate lending across Michigan with Y2K Lending. Serving investors statewide, including Metro Detroit. Contact us about your project."],

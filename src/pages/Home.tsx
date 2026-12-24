@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import lendingPages from "@/data/lending-pages.json";
 import { motion } from "framer-motion";
 import { Shield, Zap, Eye, Anchor, Clock, Building, Briefcase, Coins } from "lucide-react";
 import PageLayout from "@/components/PageLayout";
@@ -118,6 +119,7 @@ Y2K Lending works with real estate investors across Michigan, including Metro De
             <Link to="/what-we-offer" className="underline">Fix-and-flip, bridge loans, and transactional funding</Link>
             <Link to="/lending-process" className="underline">How the lending process works</Link>
             <Link to="/loan-request" className="underline">Request financing for your property</Link>
+            {lendingPages.filter(page => page.kind === "area").map(page => <Link key={page.slug} to={"/" + page.slug} className="underline">{page.label} lending</Link>)}
           </div>
         </div>
       </section>
