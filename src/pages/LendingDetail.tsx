@@ -21,7 +21,7 @@ export default function LendingDetail() {
           <div className="absolute inset-0 bg-gradient-to-b from-background/90 via-background/85 to-background" />
         </div>
         <div className="relative section-container max-w-4xl text-center">
-          <Link to={area ? "/hard-money-lending-michigan" : "/what-we-offer"} className={textLink}>{area ? "Michigan Lending" : "Financing Options"}</Link>
+          <Link to={area ? "/hard-money-lenders-metro-detroit" : "/what-we-offer"} className={textLink}>{area ? "Metro Detroit Lending" : "Financing Options"}</Link>
           <h1 className="font-heading font-bold text-4xl md:text-5xl lg:text-6xl leading-tight mt-6 mb-6">{page.title}</h1>
           <p className="text-body-lg mb-8">{page.intro}</p>
           <Link to="/loan-request" className={button}>Submit a Loan Request</Link>

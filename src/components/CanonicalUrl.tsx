@@ -7,12 +7,12 @@ const metadata: Record<string, [string, string]> = {
   ...Object.fromEntries(lendingPages.map(page => ["/" + page.slug, [page.title + " | Y2K Lending", page.description] as [string, string]])),
   "/blog": ["Michigan Real Estate & Lending Blog | Y2K Lending", "Michigan real estate market updates, mortgage rate trends, and private lending insights for Metro Detroit and surrounding counties."],
   ...Object.fromEntries(posts.map(post => ["/blog/" + post.slug, [post.title + " | Y2K Lending", post.description] as [string, string]])),
-  "/": ["Hard Money Lenders Michigan | Y2K Lending", "Explore hard money and private real estate lending across Michigan with Y2K Lending. Serving investors statewide, including Metro Detroit. Contact us about your project."],
+  "/": ["Hard Money Lending in Metro Detroit & Michigan | Y2K Lending", "Explore private real estate financing for Metro Detroit and Michigan investors through Y2K Lending, including fix-and-flip loans, bridge loans and transactional funding."],
   "/what-we-offer": ["Fix-and-Flip & Bridge Loans in Michigan | Y2K Lending", "Explore Michigan real estate financing, including fix-and-flip loans, bridge loans, transactional funding for double closings, and asset-based lending."],
   "/lending-process": ["Real Estate Investment Loan Process | Y2K Lending", "Learn how to request investment property financing with Y2K Lending, from your initial inquiry and property review to loan terms and closing."],
   "/why-choose-us": ["Private Real Estate Lending in Michigan | Y2K Lending", "Learn about Y2K Lending's approach to private real estate financing for Michigan investors, with a focus on communication, property evaluation, and execution."],
   "/loan-request": ["Request a Michigan Investment Property Loan | Y2K Lending", "Submit your Michigan real estate loan inquiry. Share the property address, requested loan amount, project details, exit strategy, and funding timeline."],
-  "/hard-money-lenders-detroit": ["Hard Money Lenders Detroit | Y2K Lending", "Explore hard money lending for Detroit investment properties, fix-and-flip projects, and bridge financing. Submit a Detroit real estate loan inquiry."],
+  "/hard-money-lenders-metro-detroit": ["Metro Detroit Hard Money Lenders | Y2K Lending", "Private real estate financing for Metro Detroit investors in Oakland, Macomb and Wayne counties, plus nearby communities. Explore fix-and-flip, bridge and transactional funding."],
   "/hard-money-lending-michigan": ["Michigan Hard Money Loans & Private Lending | Y2K Lending", "Explore hard money lending for Michigan investment properties, including Metro Detroit. Learn about fix-and-flip financing, bridge loans, and preparing a loan inquiry."],
 };
 

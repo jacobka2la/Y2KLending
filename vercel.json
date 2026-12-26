@@ -17,8 +17,8 @@
       "destination": "/loan-request/index.html"
     },
     {
-      "source": "/hard-money-lenders-detroit",
-      "destination": "/hard-money-lenders-detroit/index.html"
+      "source": "/hard-money-lenders-metro-detroit",
+      "destination": "/hard-money-lenders-metro-detroit/index.html"
     },
     {
       "source": "/hard-money-lending-michigan",
@@ -71,6 +71,13 @@
     {
       "source": "/asset-based-lending-michigan",
       "destination": "/asset-based-lending-michigan/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/hard-money-lenders-detroit",
+      "destination": "/hard-money-lenders-metro-detroit",
+      "permanent": true
     }
   ]
 }

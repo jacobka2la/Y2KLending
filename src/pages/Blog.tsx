@@ -67,7 +67,7 @@ export default function Blog() {
           <section className="card-elevated border border-border">
             <h2 className="heading-card mb-4">Discuss your Michigan real estate investment</h2>
             <p className="text-muted-foreground mb-6">Explore financing options or contact our team about your transaction.</p>
-            <div className="flex flex-wrap gap-5 items-center"><Link to="/loan-request" className={ctaClass}>Submit a Loan Request</Link><Link to="/what-we-offer" className="text-primary font-semibold underline">View financing options</Link><Link to="/hard-money-lenders-detroit" className="text-primary font-semibold underline">Detroit lending</Link></div>
+            <div className="flex flex-wrap gap-5 items-center"><Link to="/loan-request" className={ctaClass}>Submit a Loan Request</Link><Link to="/what-we-offer" className="text-primary font-semibold underline">View financing options</Link><Link to="/hard-money-lenders-metro-detroit" className="text-primary font-semibold underline">Metro Detroit hard money lending</Link></div>
           </section>
           {posts.some(p => p.slug !== post.slug) && <section className="mt-12"><h2 className="heading-card mb-5">More market insights</h2><ul className="space-y-3">{posts.filter(p=>p.slug!==post.slug).slice(0,3).map(p=><li key={p.slug}><Link className="text-primary underline" to={slugPath(p.slug)}>{p.title}</Link></li>)}</ul></section>}
         </div>

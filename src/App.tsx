@@ -37,7 +37,7 @@ const App = () => (
           <Route path="/blog/:slug" element={<Blog />} />
           {lendingPages.map(page => <Route key={page.slug} path={"/" + page.slug} element={<LendingDetail />} />)}
           <Route path="*" element={<NotFound />} />
-          <Route path="/hard-money-lenders-detroit" element={<HardMoneyDetroit />} />
+          <Route path="/hard-money-lenders-metro-detroit" element={<HardMoneyDetroit />} />
           <Route path="/hard-money-lending-michigan" element={<HardMoneyMichigan />} />
         </Routes>
       </BrowserRouter>

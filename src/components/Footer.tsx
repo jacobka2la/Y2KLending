@@ -9,7 +9,7 @@ const Footer = () => {
           <div>
             <h3 className="text-xl font-bold font-body text-primary-foreground mb-4">Y2K Lending</h3>
             <p className="text-sm opacity-60 leading-relaxed max-w-xs mx-auto md:mx-0">
-              Michigan-focused private real estate lending for investors. Contact our team to discuss your property and financing goals.
+              Private real estate lending for investors across Metro Detroit and Michigan. Contact our team to discuss your property and financing goals.
             </p>
           </div>
 
@@ -20,7 +20,7 @@ const Footer = () => {
               {[
                 { label: "Who We Are", path: "/" },
                 { label: "Michigan Hard Money Loans", path: "/hard-money-lending-michigan" },
-                { label: "Detroit Hard Money Loans", path: "/hard-money-lenders-detroit" },
+                { label: "Metro Detroit Hard Money Loans", path: "/hard-money-lenders-metro-detroit" },
                 { label: "What We Offer", path: "/what-we-offer" },
                 { label: "Real Estate & Lending Blog", path: "/blog" },
                 { label: "Lending Process", path: "/lending-process" },

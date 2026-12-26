@@ -96,7 +96,7 @@ export default function HardMoneyMichigan() {
               Michigan property markets can differ significantly by community. Comparable sales, local taxes, renovation costs,
               holding expenses, and resale demand all affect an investor's business plan.
             </p>
-            <Link to="/hard-money-lenders-detroit" className="inline-flex items-center gap-2 text-primary font-semibold underline">
+            <Link to="/hard-money-lenders-metro-detroit" className="inline-flex items-center gap-2 text-primary font-semibold underline">
               Explore Metro Detroit lending <ArrowRight className="w-4 h-4" />
             </Link>
           </AnimatedSection>
