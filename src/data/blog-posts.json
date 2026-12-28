@@ -48,5 +48,65 @@
         "url": "https://gmaronline.com/node/59520"
       }
     ]
+  },
+  {
+    "slug": "metro-detroit-fix-and-flip-holding-costs-winter-2027",
+    "title": "Metro Detroit Fix-and-Flip Loans: Budgeting for Winter Holding Costs in 2027",
+    "description": "Plan a Metro Detroit house flip around winter renovation delays, resale timelines and carrying costs using November 2026 housing data.",
+    "date": "2026-12-28",
+    "category": "Investor Education",
+    "region": "Metro Detroit",
+    "intro": "A winter fix-and-flip budget needs to cover more than the purchase and renovation. Investors in Metro Detroit also need to account for the time between acquisition, repairs, listing and final resale. November housing data provides a useful starting point for testing those assumptions heading into 2027.",
+    "sections": [
+      {
+        "heading": "Why the resale timeline matters this winter",
+        "paragraphs": [
+          "Realcomp's November 2026 report for its entire MLS coverage area recorded 6,836 closed sales, down 15% from November 2025, while ending inventory increased 19.8%. Average days on market rose from 40 to 43. These figures cover the wider MLS territory, not just Metro Detroit.",
+          "Realtor.com's December 3 report separately found that active listings in the Detroit metro increased 15.2% year over year in November. More competing listings and a slower sales pace make it useful to test a longer holding period rather than assuming a renovated home will sell immediately. Neither dataset predicts the outcome of a specific flip."
+        ]
+      },
+      {
+        "heading": "Compare the local market before estimating resale value",
+        "paragraphs": [
+          "A December 15 analysis by The MJA Company, using Realcomp residential closings from October 16 through December 15, reported median listing-to-closing periods of 50 days in Oakland County and 52 days in both Macomb and Wayne counties. These periods include the time after a buyer goes under contract, but exclude renovation time before listing.",
+          "For a property in Troy or Farmington Hills, compare renovated homes of similar size, age and condition within the relevant neighborhood. Apply the same approach in Warren, Sterling Heights, Livonia or Dearborn rather than using a countywide median as an after-repair value. Check competing active listings as well as completed sales, and distinguish asking prices from actual sale prices."
+        ]
+      },
+      {
+        "heading": "Build a winter holding-cost budget",
+        "paragraphs": [
+          "Separate acquisition expenses, renovation costs, recurring carrying expenses and resale costs. Recurring items can include financing costs, property taxes, insurance, utilities, heating, snow removal, security and maintenance. Ask the insurer about coverage for vacant properties and renovations. Confirm permit requirements and inspection scheduling with the municipality before committing to a construction timeline.",
+          "Winter work can introduce additional sequencing issues: exterior painting, roofing, concrete work and landscaping may depend on weather and product specifications. Maintain a contingency for repairs discovered after acquisition and account for the time needed to complete inspections and address buyer-requested repairs."
+        ]
+      },
+      {
+        "heading": "Stress-test the exit before requesting financing",
+        "paragraphs": [
+          "Create a base-case timeline from acquisition through resale, then model an additional month and two additional months of holding. Multiply recurring monthly expenses by the extra time and include any financing extension costs that would apply under the actual proposed agreement. Separately test a lower resale price and higher renovation expenses. This makes it easier to identify which assumptions have the greatest effect on the project's margin.",
+          "A useful project calculation is expected net sale proceeds minus acquisition, renovation, financing, carrying and selling expenses. Avoid counting a cost twice if it is already included in net proceeds. A profitable-looking difference between purchase price and expected resale value is not the same as net profit."
+        ]
+      },
+      {
+        "heading": "What to prepare for a Metro Detroit fix-and-flip loan inquiry",
+        "paragraphs": [
+          "Gather the property address, purchase contract or ownership details, itemized scope of work, contractor estimates, comparable sales, expected project schedule and intended repayment strategy. Ask how any renovation disbursements, maturity dates, extensions and payoff arrangements would work under the proposed financing agreement.",
+          "Fix-and-flip financing and bridge financing may serve different project needs. Y2K Lending reviews investment-property inquiries across Metro Detroit and Michigan; terms and availability are discussed individually. The market figures above are not loan terms, and an inquiry does not guarantee funding."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Realcomp — November 2026 Housing Market Report",
+        "url": "https://realcomp.moveinmichigan.com/Portals/0/StatisticsDocuments/MonthSummaries/2026%20Statistics/November-Lead-Sheet-2026.pdf"
+      },
+      {
+        "name": "Realtor.com — Detroit metro November 2026 listing report, December 3",
+        "url": "https://www.realtor.com/news/local/detroit-mi/real-estate-market-detroit-mi-november-2026/"
+      },
+      {
+        "name": "The MJA Company — Metro Detroit county-level Realcomp analysis, December 15, 2026",
+        "url": "https://themja.com/blog/metro-detroit-housing-market-december-2026"
+      }
+    ]
   }
 ]
